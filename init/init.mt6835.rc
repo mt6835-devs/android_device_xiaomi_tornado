@@ -426,6 +426,18 @@ on post-fs-data
 
     #Fingerprint
     chmod 0666 /dev/goodix_fp
+    chown system system /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/clk_enable
+    chown system system /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/hw_reset
+    chown system system /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/irq
+    chown system system /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/power_ctrl
+    chown system system /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/screen
+    chown system system /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/wakeup_enable
+    chmod 0660 /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/irq
+    chmod 0660 /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/power_ctrl
+    chmod 0660 /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/screen
+    chmod 0220 /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/clk_enable
+    chmod 0220 /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/hw_reset
+    chmod 0220 /sys/devices/platform/soc/11011000.spi1/spi_master/spi1/spi1.0/wakeup_enable
 
     #vdec-fmt
     chmod 0660 /dev/vdec-fmt
