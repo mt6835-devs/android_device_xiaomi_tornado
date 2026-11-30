@@ -4,3 +4,6 @@ type camera_persist_file, file_type;
 
 # Touchscreen
 type proc_tp_gesture, fs_type, proc_type;
+
+# Fingerprint
+type sysfs_fpc, fs_type, sysfs_type;

@@ -1968,6 +1968,7 @@ vendor/lib64/libwvaidl.so
 # Fingerprint
 vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
 vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc
+vendor/lib64/hw/fingerprint.fpc.default.so
 vendor/lib64/hw/fingerprint.goodix.default.so:vendor/lib64/hw/fingerprint.goodix.air.so;FIX_SONAME
 vendor/lib64/hw/fingerprint.silead.default.so
 vendor/lib64/libgf_hal.so
@@ -2422,9 +2423,11 @@ vendor/lib64/libgz_gp_client.so
 vendor/lib64/libgz_uree.so
 vendor/lib64/libteecli.so
 vendor/lib64/libthha.so
+vendor/mitee/ta/123af5d1-d6f5-cc54-f78fa19030b2e76a.ta
 vendor/mitee/ta/14b0aad8-c011-4a3f-b66aca8d0e66f273.ta
 vendor/mitee/ta/377ee4e8-af0e-474f-a9d636a9268fe85c.ta
 vendor/mitee/ta/3d08821c-33a6-11e6-a1fa089e01c83aa2.ta
+vendor/mitee/ta/3ddc5c38-d3f8-430b-b147d09825ad75d5.ta
 vendor/mitee/ta/4d573443-6a56-4272-ac6f2425af9ef9bb.ta
 vendor/mitee/ta/511ead0a-0000-0000-0000000000000000.ta
 vendor/mitee/ta/59a4867c-9fe5-f7c2-b409a46bae6ff73e.ta
@@ -2438,6 +2441,7 @@ vendor/mitee/ta/9811c1f6-47e3-5cea-ae6ef62ba433c4fd.ta
 vendor/mitee/ta/dba51a17-0563-11e7-93b16fa7b0071a51.ta
 vendor/mitee/ta/e5140b33-76fa-4c63-ab18062caab2fb5c.ta
 vendor/mitee/ta/e97c270e-a5c4-4c58-bcd3384a2fa2539e.ta
+vendor/mitee/ta/f13010e0-2ae1-11e5-896a0002a5d5c51d.ta
 
 # Thermal
 vendor/bin/mi_thermald
