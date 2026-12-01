@@ -1,0 +1,9 @@
+# Mistos
+ro.mist.display=720 x 1600, 120 hz
+ro.mist.battery=5000mah
+ro.mist.soc=Dimensity 6300
+ro.mist.camera=50MP + 2MP
+ro.mist.front=5MP
+ro.mist.platform=MT6835
+ro.mist.screen=6.74' IPS LCD
+ro.mist.device.name=REDMI 15C 5G
