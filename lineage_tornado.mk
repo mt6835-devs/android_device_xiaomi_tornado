@@ -21,3 +21,16 @@ PRODUCT_MODEL := 2508CRN2B1
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
+PRODUCT_BRAND_FOR_ATTESTATION := $(PRODUCT_BRAND)
+PRODUCT_DEVICE_FOR_ATTESTATION := $(PRODUCT_DEVICE)
+PRODUCT_MODEL_FOR_ATTESTATION := $(PRODUCT_MODEL)
+PRODUCT_NAME_FOR_ATTESTATION := tornado_global
+PRODUCT_MANUFACTURER_FOR_ATTESTATION := $(PRODUCT_MANUFACTURER)
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    BuildDesc="missi-user 16 BP2A.250605.031.A3 OS3.0.306.0.WPOMIXM release-keys" \
+    BuildFingerprint=Redmi/tornado_global/tornado:16/BP2A.250605.031.A3/OS3.0.306.0.WPOMIXM:user/release-keys \
+    DeviceName=tornado \
+    DeviceProduct=tornado_global \
+    SystemDevice=tornado \
+    SystemName=tornado_global
