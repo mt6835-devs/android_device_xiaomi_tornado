@@ -85,15 +85,6 @@ on property:sys.boot_completed=1
     write /proc/sys/vm/watermark_scale_factor 90
     write /proc/sys/vm/swappiness 130
 
-on init
-    insmod /vendor/lib/modules/millet_core.ko
-    insmod /vendor/lib/modules/binder_gki.ko
-    insmod /vendor/lib/modules/millet_binder.ko
-    insmod /vendor/lib/modules/millet_hs.ko
-    insmod /vendor/lib/modules/millet_pkg.ko
-    insmod /vendor/lib/modules/millet_sig.ko
-    insmod /vendor/lib/modules/millet_oem_cgroup.ko
-
 #+ExtR HTH-404417 add by longcheer, 20240512, support single sim
 on property:ro.boot.multisim=ss
     #setprop ro.boot.product.hardware.sku ${ro.boot.multisim}
