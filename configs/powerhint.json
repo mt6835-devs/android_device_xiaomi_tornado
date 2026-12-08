@@ -49,23 +49,49 @@
       "ResetOnInit": true
     },
     {
-      "Name": "Policy0RateLimit",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy0/schedutil/rate_limit_us",
+      "Name": "Policy0UpRate",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/sugov_ext/up_rate_limit_us",
       "Values": [
         "0",
+        "500",
         "1000"
       ],
-      "DefaultIndex": 1,
+      "DefaultIndex": 2,
       "ResetOnInit": true
     },
     {
-      "Name": "Policy6RateLimit",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy6/schedutil/rate_limit_us",
+      "Name": "Policy0DownRate",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/sugov_ext/down_rate_limit_us",
+      "Values": [
+        "60000",
+        "20000",
+        "5000",
+        "0"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "Policy6UpRate",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy6/sugov_ext/up_rate_limit_us",
       "Values": [
         "0",
+        "500",
         "1000"
       ],
-      "DefaultIndex": 1,
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "Policy6DownRate",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy6/sugov_ext/down_rate_limit_us",
+      "Values": [
+        "60000",
+        "20000",
+        "5000",
+        "0"
+      ],
+      "DefaultIndex": 2,
       "ResetOnInit": true
     },
     {
@@ -200,15 +226,27 @@
     },
     {
       "PowerHint": "INTERACTION",
-      "Node": "Policy0RateLimit",
+      "Node": "Policy0UpRate",
       "Duration": 0,
       "Value": "0"
     },
     {
       "PowerHint": "INTERACTION",
-      "Node": "Policy6RateLimit",
+      "Node": "Policy6UpRate",
       "Duration": 0,
       "Value": "0"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "Policy0DownRate",
+      "Duration": 0,
+      "Value": "20000"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "Policy6DownRate",
+      "Duration": 0,
+      "Value": "20000"
     },
     {
       "PowerHint": "LAUNCH",
@@ -248,15 +286,27 @@
     },
     {
       "PowerHint": "LAUNCH",
-      "Node": "Policy0RateLimit",
+      "Node": "Policy0UpRate",
       "Duration": 3000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
-      "Node": "Policy6RateLimit",
+      "Node": "Policy6UpRate",
       "Duration": 3000,
       "Value": "0"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "Policy0DownRate",
+      "Duration": 3000,
+      "Value": "60000"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "Policy6DownRate",
+      "Duration": 3000,
+      "Value": "60000"
     },
     {
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
