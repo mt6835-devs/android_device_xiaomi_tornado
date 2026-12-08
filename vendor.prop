@@ -128,9 +128,6 @@ ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.framebuffer_target=false
 ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.hal_format=0x1
 ro.vendor.arm.egl.configs.r8_g8_b8_a8_32bit_fixed.recordable=true
 
-# HWUI
-debug.hwui.use_hint_manager=true
-
 # IMS
 persist.vendor.anr.enhancement=0
 persist.vendor.mtk.volte.enable=1
