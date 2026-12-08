@@ -54,6 +54,9 @@
 # Media
 /(vendor|system/vendor)/bin/hw/android\.hardware\.media\.c2-mtk-service                                u:object_r:mtk_hal_c2_exec:s0
 
+# Neural Networks
+/(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks-shim-service-mtk-lazy                 u:object_r:mtk_hal_neuralnetworks_exec:s0
+
 # Sensor
 /vendor/bin/hw/android\.hardware\.sensors-service\.xiaomi-multihal                                     u:object_r:hal_sensors_default_exec:s0
 
