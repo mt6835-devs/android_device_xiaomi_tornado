@@ -21,14 +21,14 @@
         "950000",
         "650000"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 3,
       "ResetOnInit": true
     },
     {
       "Name": "CPUBigClusterMaxFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy6/scaling_max_freq",
       "Values": [
-        "2200000",
+        "2400000",
         "2000000",
         "1800000",
         "1600000"
@@ -45,80 +45,54 @@
         "1000000",
         "700000"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 3,
       "ResetOnInit": true
     },
     {
-      "Name": "Policy0UpRate",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy0/sugov_ext/up_rate_limit_us",
+      "Name": "Policy0RateLimit",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy0/schedutil/rate_limit_us",
       "Values": [
-        "1000",
-        "500",
-        "0"
+        "0",
+        "1000"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
-      "Name": "Policy0DownRate",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy0/sugov_ext/down_rate_limit_us",
+      "Name": "Policy6RateLimit",
+      "Path": "/sys/devices/system/cpu/cpufreq/policy6/schedutil/rate_limit_us",
       "Values": [
-        "5000",
-        "20000",
-        "60000",
-        "0"
+        "0",
+        "1000"
       ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
-    },
-    {
-      "Name": "Policy6UpRate",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy6/sugov_ext/up_rate_limit_us",
-      "Values": [
-        "1000",
-        "500",
-        "0"
-      ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
-    },
-    {
-      "Name": "Policy6DownRate",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy6/sugov_ext/down_rate_limit_us",
-      "Values": [
-        "5000",
-        "20000",
-        "60000",
-        "0"
-      ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
       "Name": "TopAppUclampMin",
       "Path": "/dev/cpuctl/top-app/cpu.uclamp.min",
       "Values": [
-        "0",
-        "25",
-        "40",
-        "50",
+        "100",
         "75",
-        "100"
+        "50",
+        "40",
+        "25",
+        "0"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 5,
       "ResetOnInit": true
     },
     {
       "Name": "ForegroundUclampMin",
       "Path": "/dev/cpuctl/foreground/cpu.uclamp.min",
       "Values": [
-        "0",
-        "25",
-        "50",
+        "100",
         "75",
-        "100"
+        "50",
+        "25",
+        "0"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 4,
       "ResetOnInit": true
     },
     {
@@ -128,7 +102,7 @@
         "0",
         "1"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -138,7 +112,7 @@
         "0",
         "1"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
@@ -226,27 +200,15 @@
     },
     {
       "PowerHint": "INTERACTION",
-      "Node": "Policy0UpRate",
+      "Node": "Policy0RateLimit",
       "Duration": 0,
       "Value": "0"
     },
     {
       "PowerHint": "INTERACTION",
-      "Node": "Policy6UpRate",
+      "Node": "Policy6RateLimit",
       "Duration": 0,
       "Value": "0"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "Policy0DownRate",
-      "Duration": 0,
-      "Value": "20000"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "Policy6DownRate",
-      "Duration": 0,
-      "Value": "20000"
     },
     {
       "PowerHint": "LAUNCH",
@@ -286,27 +248,15 @@
     },
     {
       "PowerHint": "LAUNCH",
-      "Node": "Policy0UpRate",
+      "Node": "Policy0RateLimit",
       "Duration": 3000,
       "Value": "0"
     },
     {
       "PowerHint": "LAUNCH",
-      "Node": "Policy6UpRate",
+      "Node": "Policy6RateLimit",
       "Duration": 3000,
       "Value": "0"
-    },
-    {
-      "PowerHint": "LAUNCH",
-      "Node": "Policy0DownRate",
-      "Duration": 3000,
-      "Value": "60000"
-    },
-    {
-      "PowerHint": "LAUNCH",
-      "Node": "Policy6DownRate",
-      "Duration": 3000,
-      "Value": "60000"
     },
     {
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
