@@ -21,6 +21,8 @@ on init
     write /sys/devices/system/cpu/cpufreq/policy6/scaling_governor "performance"
 
     # Disable printk logging
+    write /proc/mtprintk 0
+    write /proc/sys/kernel/printk "1 4 1 7"
     write /proc/sys/kernel/printk_devkmsg off
 
     # Sched tuning
