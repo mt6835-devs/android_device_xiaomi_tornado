@@ -228,3 +228,5 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # Inherit the proprietary files
 include vendor/xiaomi/tornado/BoardConfigVendor.mk
+
+-include device/xiaomi/tornado-micam/BoardConfig.mk

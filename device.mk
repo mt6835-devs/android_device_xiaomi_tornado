@@ -354,3 +354,5 @@ PRODUCT_COPY_FILES += \
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/xiaomi/tornado/tornado-vendor.mk)
+
+$(call inherit-product-if-exists, device/xiaomi/tornado-micam/device.mk)
